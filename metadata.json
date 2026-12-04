@@ -1,0 +1,6 @@
+{
+  "name": "DawaCare",
+  "description": "Plateforme intelligente de gestion et de suivi des médicaments pour personnes âgées et familles avec pilulier connecté IoT et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
